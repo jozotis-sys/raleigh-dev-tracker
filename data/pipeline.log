@@ -3607,3 +3607,24 @@
 [2026-11-29 19:02:14 UTC]     No development cases found on this agenda (yet).
 [2026-11-29 19:02:16 UTC] === Run finished. 55 meeting(s) processed total, 39 awaiting an agenda, 198 case(s) in store, 0 new this run. ===
 
+[2026-11-30 23:55:21 UTC] === Run started. 55 meeting(s) already processed, 39 awaiting an agenda, 198 case(s) in store. ===
+[2026-11-30 23:55:22 UTC] Checking committee: City Council
+[2026-11-30 23:55:27 UTC]   Found 8 meeting link(s) total, 1 new, 0 recheck(s).
+[2026-11-30 23:55:27 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=65330fc5-66bf-4d73-884e-d5eb7a7ffd7e&Agenda=Agenda&lang=English
+[2026-11-30 23:55:32 UTC]     No development cases found on this agenda (yet).
+[2026-11-30 23:55:34 UTC] Checking committee: City Council
+[2026-11-30 23:55:39 UTC]   Found 8 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-11-30 23:55:39 UTC] Checking committee: Planning Commission
+[2026-11-30 23:55:44 UTC]   Found 28 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-11-30 23:55:44 UTC] Checking committee: Planning Commission
+[2026-11-30 23:55:50 UTC]   Found 17 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-11-30 23:55:50 UTC] Checking committee: Board of Adjustment
+[2026-11-30 23:55:55 UTC]   Found 20 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-11-30 23:55:55 UTC] Checking committee: Board of Adjustment
+[2026-11-30 23:56:01 UTC]   Found 11 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-11-30 23:56:01 UTC] Checking committee: Design Review Commission
+[2026-11-30 23:56:06 UTC]   Found 27 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-11-30 23:56:06 UTC] Checking committee: Design Review Commission
+[2026-11-30 23:56:12 UTC]   Found 12 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-11-30 23:56:12 UTC] === Run finished. 55 meeting(s) processed total, 40 awaiting an agenda, 198 case(s) in store, 0 new this run. ===
+
