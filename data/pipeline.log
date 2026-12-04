@@ -3712,3 +3712,38 @@
 [2026-12-03 13:08:05 UTC]   Found 11 meeting link(s) total, 0 new, 0 recheck(s).
 [2026-12-03 13:08:05 UTC] === Run finished. 55 meeting(s) processed total, 44 awaiting an agenda, 198 case(s) in store, 0 new this run. ===
 
+[2026-12-04 19:36:19 UTC] === Run started. 55 meeting(s) already processed, 44 awaiting an agenda, 198 case(s) in store. ===
+[2026-12-04 19:36:20 UTC] Checking committee: City Council
+[2026-12-04 19:36:26 UTC]   Found 8 meeting link(s) total, 4 new, 0 recheck(s).
+[2026-12-04 19:36:26 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=e45de156-fb1b-44f3-b05b-769e578adc58&Agenda=Agenda&lang=English
+[2026-12-04 19:36:30 UTC]     TC-07-26: address_guess = None
+[2026-12-04 19:36:32 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=62c255fa-d90b-4243-93db-6df2b2591e3b&Agenda=Agenda&lang=English
+[2026-12-04 19:36:36 UTC]     No development cases found on this agenda (yet).
+[2026-12-04 19:36:38 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=164b09da-1208-45a2-9609-a75a134cd6d5&Agenda=Agenda&lang=English
+[2026-12-04 19:36:43 UTC]     No development cases found on this agenda (yet).
+[2026-12-04 19:36:45 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=51e761e2-f610-425d-8437-141bd0e1e63b&Agenda=Agenda&lang=English
+[2026-12-04 19:36:49 UTC]     BOA-0055-2026: address_guess = None
+[2026-12-04 19:36:50 UTC]     BOA-0056-2026: address_guess = None
+[2026-12-04 19:36:50 UTC]     BOA-0059-2026: address_guess = None
+[2026-12-04 19:36:50 UTC]     BOA-0057-2026: address_guess = '2504 Kenmore Drive'
+[2026-12-04 19:36:50 UTC]     BOA-0058-2026: address_guess = None
+[2026-12-04 19:36:51 UTC]     BOA-0060-2026: address_guess = None
+[2026-12-04 19:36:51 UTC]     BOA-0062-2026: address_guess = None
+[2026-12-04 19:36:51 UTC]     BOA-0063-2026: address_guess = None
+[2026-12-04 19:36:51 UTC]     BOA-0065-2026: address_guess = None
+[2026-12-04 19:36:53 UTC] Checking committee: City Council
+[2026-12-04 19:36:59 UTC]   Found 8 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-04 19:36:59 UTC] Checking committee: Planning Commission
+[2026-12-04 19:37:04 UTC]   Found 28 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-04 19:37:04 UTC] Checking committee: Planning Commission
+[2026-12-04 19:37:10 UTC]   Found 17 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-04 19:37:10 UTC] Checking committee: Board of Adjustment
+[2026-12-04 19:37:16 UTC]   Found 20 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-04 19:37:16 UTC] Checking committee: Board of Adjustment
+[2026-12-04 19:37:21 UTC]   Found 11 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-04 19:37:21 UTC] Checking committee: Design Review Commission
+[2026-12-04 19:37:27 UTC]   Found 28 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-04 19:37:27 UTC] Checking committee: Design Review Commission
+[2026-12-04 19:37:32 UTC]   Found 12 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-04 19:37:32 UTC] === Run finished. 57 meeting(s) processed total, 46 awaiting an agenda, 202 case(s) in store, 4 new this run. ===
+
