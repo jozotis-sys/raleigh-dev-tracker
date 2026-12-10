@@ -3903,3 +3903,28 @@
 [2026-12-08 22:13:52 UTC]   Found 12 meeting link(s) total, 0 new, 0 recheck(s).
 [2026-12-08 22:13:52 UTC] === Run finished. 57 meeting(s) processed total, 46 awaiting an agenda, 202 case(s) in store, 0 new this run. ===
 
+[2026-12-10 01:17:10 UTC] === Run started. 57 meeting(s) already processed, 46 awaiting an agenda, 202 case(s) in store. ===
+[2026-12-10 01:17:10 UTC] Checking committee: City Council
+[2026-12-10 01:17:16 UTC]   Found 9 meeting link(s) total, 3 new, 0 recheck(s).
+[2026-12-10 01:17:16 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=3ae48d38-97a3-41dc-9041-ca64d99a9133&Agenda=Agenda&lang=English
+[2026-12-10 01:17:20 UTC]     No development cases found on this agenda (yet).
+[2026-12-10 01:17:22 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=5565e0d4-31da-4fd3-abf5-2a5fa3d822ca&Agenda=Agenda&lang=English
+[2026-12-10 01:17:26 UTC]     No development cases found on this agenda (yet).
+[2026-12-10 01:17:28 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=dac6cb87-80c5-4c1c-ab41-1be7c7cf34ba&Agenda=Agenda&lang=English
+[2026-12-10 01:17:33 UTC]     No development cases found on this agenda (yet).
+[2026-12-10 01:17:35 UTC] Checking committee: City Council
+[2026-12-10 01:17:40 UTC]   Found 9 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-10 01:17:40 UTC] Checking committee: Planning Commission
+[2026-12-10 01:17:46 UTC]   Found 30 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-10 01:17:46 UTC] Checking committee: Planning Commission
+[2026-12-10 01:17:51 UTC]   Found 18 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-10 01:17:51 UTC] Checking committee: Board of Adjustment
+[2026-12-10 01:17:57 UTC]   Found 21 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-10 01:17:57 UTC] Checking committee: Board of Adjustment
+[2026-12-10 01:18:03 UTC]   Found 12 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-10 01:18:03 UTC] Checking committee: Design Review Commission
+[2026-12-10 01:18:09 UTC]   Found 29 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-10 01:18:09 UTC] Checking committee: Design Review Commission
+[2026-12-10 01:18:14 UTC]   Found 13 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-10 01:18:14 UTC] === Run finished. 57 meeting(s) processed total, 49 awaiting an agenda, 202 case(s) in store, 0 new this run. ===
+
