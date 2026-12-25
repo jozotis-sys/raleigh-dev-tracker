@@ -4536,3 +4536,48 @@
 [2026-12-24 17:35:18 UTC]   Found 33 meeting link(s) total, 0 new, 0 recheck(s).
 [2026-12-24 17:35:18 UTC] === Run finished. 58 meeting(s) processed total, 81 awaiting an agenda, 205 case(s) in store, 0 new this run. ===
 
+[2026-12-25 17:29:40 UTC] === Run started. 58 meeting(s) already processed, 81 awaiting an agenda, 205 case(s) in store. ===
+[2026-12-25 17:29:40 UTC] Checking committee: City Council
+[2026-12-25 17:29:46 UTC]   Found 29 meeting link(s) total, 0 new, 13 recheck(s).
+[2026-12-25 17:29:46 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=f356d291-fb4e-4b6d-a2d4-051bf1bd2479&Agenda=Agenda&lang=English
+[2026-12-25 17:29:50 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:29:52 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=854cac43-e99b-4766-9a1b-122f2e4b034a&Agenda=Agenda&lang=English
+[2026-12-25 17:29:56 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:29:58 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=f83336e6-f910-4589-a596-a442c912d595&Agenda=Agenda&lang=English
+[2026-12-25 17:30:02 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:30:04 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=fd5d36e1-0ae3-4fad-aaa7-ab6bd24eb4b0&Agenda=Agenda&lang=English
+[2026-12-25 17:30:08 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:30:10 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=4dbcafac-4b13-4d5a-bc25-1e05a165c374&Agenda=Agenda&lang=English
+[2026-12-25 17:30:14 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:30:16 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=34ca25b5-fd05-4dda-99ab-416ef09ad057&Agenda=Agenda&lang=English
+[2026-12-25 17:30:20 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:30:22 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=5f10bb37-b55c-4144-af31-31b810897a75&Agenda=Agenda&lang=English
+[2026-12-25 17:30:26 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:30:28 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=b8ab3d65-c57e-475d-99ae-4734a24336f3&Agenda=Agenda&lang=English
+[2026-12-25 17:30:32 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:30:34 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=cbac2678-a350-4855-8ddd-6de29684078e&Agenda=Agenda&lang=English
+[2026-12-25 17:30:37 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:30:39 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=52734829-e5bb-42a9-b8c4-1b5e6e353c3d&Agenda=Agenda&lang=English
+[2026-12-25 17:30:43 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:30:45 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=d2c56246-913b-4e20-bad6-7c01939b0358&Agenda=Agenda&lang=English
+[2026-12-25 17:30:49 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:30:51 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=3dec2a97-15aa-4b5d-a88e-334230d03f8b&Agenda=Agenda&lang=English
+[2026-12-25 17:30:55 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:30:57 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=772bcd37-434b-4512-a689-a785c3d788b6&Agenda=Agenda&lang=English
+[2026-12-25 17:31:01 UTC]     No development cases found on this agenda (yet).
+[2026-12-25 17:31:03 UTC] Checking committee: City Council
+[2026-12-25 17:31:09 UTC]   Found 29 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-25 17:31:09 UTC] Checking committee: Planning Commission
+[2026-12-25 17:31:15 UTC]   Found 50 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-25 17:31:15 UTC] Checking committee: Planning Commission
+[2026-12-25 17:31:21 UTC]   Found 38 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-25 17:31:21 UTC] Checking committee: Board of Adjustment
+[2026-12-25 17:31:27 UTC]   Found 42 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-25 17:31:27 UTC] Checking committee: Board of Adjustment
+[2026-12-25 17:31:32 UTC]   Found 32 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-25 17:31:32 UTC] Checking committee: Design Review Commission
+[2026-12-25 17:31:38 UTC]   Found 49 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-25 17:31:38 UTC] Checking committee: Design Review Commission
+[2026-12-25 17:31:44 UTC]   Found 33 meeting link(s) total, 0 new, 0 recheck(s).
+[2026-12-25 17:31:44 UTC] === Run finished. 58 meeting(s) processed total, 81 awaiting an agenda, 205 case(s) in store, 0 new this run. ===
+
