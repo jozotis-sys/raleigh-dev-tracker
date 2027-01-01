@@ -4882,3 +4882,62 @@
 [2026-12-31 18:26:59 UTC]   Found 37 meeting link(s) total, 0 new, 0 recheck(s).
 [2026-12-31 18:26:59 UTC] === Run finished. 59 meeting(s) processed total, 84 awaiting an agenda, 210 case(s) in store, 0 new this run. ===
 
+[2027-01-01 18:44:06 UTC] === Run started. 59 meeting(s) already processed, 84 awaiting an agenda, 210 case(s) in store. ===
+[2027-01-01 18:44:07 UTC] Checking committee: City Council
+[2027-01-01 18:44:12 UTC]   Found 34 meeting link(s) total, 1 new, 1 recheck(s).
+[2027-01-01 18:44:12 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=ffa99ad2-1f38-4fc4-af51-55a4f4903d0b&Agenda=Agenda&lang=English
+[2027-01-01 18:44:17 UTC]     TC-07-26: address_guess = None
+[2027-01-01 18:44:18 UTC]     Z-24-26: address_guess = None
+[2027-01-01 18:44:19 UTC]     Z-34-26: address_guess = None
+[2027-01-01 18:44:19 UTC]     Z-37-26: address_guess = None
+[2027-01-01 18:44:20 UTC]     Z-25-26: address_guess = None
+[2027-01-01 18:44:21 UTC]     Z-28-26: address_guess = None
+[2027-01-01 18:44:22 UTC]     Z-36-26: address_guess = None
+[2027-01-01 18:44:24 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=c31a95a2-2436-4520-bb59-57139d881609&Agenda=Agenda&lang=English
+[2027-01-01 18:44:28 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:44:30 UTC] Checking committee: City Council
+[2027-01-01 18:44:36 UTC]   Found 34 meeting link(s) total, 0 new, 0 recheck(s).
+[2027-01-01 18:44:36 UTC] Checking committee: Planning Commission
+[2027-01-01 18:44:42 UTC]   Found 55 meeting link(s) total, 0 new, 1 recheck(s).
+[2027-01-01 18:44:42 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=74fc1a06-8253-41e1-bd3f-0d25f66871ce&Agenda=Agenda&lang=English
+[2027-01-01 18:44:46 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:44:48 UTC] Checking committee: Planning Commission
+[2027-01-01 18:44:54 UTC]   Found 43 meeting link(s) total, 0 new, 0 recheck(s).
+[2027-01-01 18:44:54 UTC] Checking committee: Board of Adjustment
+[2027-01-01 18:45:00 UTC]   Found 47 meeting link(s) total, 0 new, 1 recheck(s).
+[2027-01-01 18:45:00 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=1c2b273f-637f-4717-aff4-b76fccdea1a1&Agenda=Agenda&lang=English
+[2027-01-01 18:45:05 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:45:07 UTC] Checking committee: Board of Adjustment
+[2027-01-01 18:45:12 UTC]   Found 37 meeting link(s) total, 0 new, 1 recheck(s).
+[2027-01-01 18:45:12 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=c20e2071-50d2-4513-8097-43c999600241&Agenda=Agenda&lang=English
+[2027-01-01 18:45:17 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:45:19 UTC] Checking committee: Design Review Commission
+[2027-01-01 18:45:25 UTC]   Found 54 meeting link(s) total, 0 new, 11 recheck(s).
+[2027-01-01 18:45:25 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=bba3a6b7-8cd5-4f31-9afa-fd44a822c6c4&Agenda=Agenda&lang=English
+[2027-01-01 18:45:29 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:45:31 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=f1db78ef-f717-4137-a4e2-4359e7508933&Agenda=Agenda&lang=English
+[2027-01-01 18:45:35 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:45:37 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=392b3b42-a3e7-40d4-bb7d-9bb3564bba6c&Agenda=Agenda&lang=English
+[2027-01-01 18:45:41 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:45:43 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=54b4a5e1-01eb-4a49-bde9-264a9afb5296&Agenda=Agenda&lang=English
+[2027-01-01 18:45:47 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:45:49 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=10c76b60-0972-4b49-9459-25ef34e51ebc&Agenda=Agenda&lang=English
+[2027-01-01 18:45:53 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:45:55 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=95575cc4-3cd0-425f-8c71-270f327a4596&Agenda=Agenda&lang=English
+[2027-01-01 18:45:59 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:46:01 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=3ea3c008-33ec-4a6d-8576-144f041353af&Agenda=Agenda&lang=English
+[2027-01-01 18:46:05 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:46:07 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=87b0b3d2-bdbc-4185-a4ce-876153d6454e&Agenda=Agenda&lang=English
+[2027-01-01 18:46:11 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:46:13 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=b30985ac-573a-47dc-b4e2-ef85970578db&Agenda=Agenda&lang=English
+[2027-01-01 18:46:17 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:46:19 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=1ad81101-faf3-4b04-bc2c-3e4dbb70b6e2&Agenda=Agenda&lang=English
+[2027-01-01 18:46:23 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:46:26 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=43a12b53-e07b-4c9d-a776-7fd6c8ea5dbd&Agenda=Agenda&lang=English
+[2027-01-01 18:46:30 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:46:32 UTC] Checking committee: Design Review Commission
+[2027-01-01 18:46:37 UTC]   Found 38 meeting link(s) total, 0 new, 1 recheck(s).
+[2027-01-01 18:46:37 UTC]   Fetching meeting: https://pub-raleighnc.escribemeetings.com/Meeting.aspx?Id=1fcbb5be-d1d6-4f31-a544-6f2a8bb61209&Agenda=Agenda&lang=English
+[2027-01-01 18:46:41 UTC]     No development cases found on this agenda (yet).
+[2027-01-01 18:46:43 UTC] === Run finished. 60 meeting(s) processed total, 84 awaiting an agenda, 210 case(s) in store, 0 new this run. ===
+
